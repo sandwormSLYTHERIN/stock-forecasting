@@ -1,0 +1,12 @@
+yfinance>=0.2.38
+torch>=2.3.0
+transformers>=4.41.0
+scikit-learn>=1.5.0
+statsmodels>=0.14.0
+fastapi>=0.111.0
+uvicorn>=0.30.0
+pydantic>=2.7.0
+streamlit>=1.35.0
+plotly>=5.22.0
+requests>=2.32.0
+python-dotenv>=1.0.0

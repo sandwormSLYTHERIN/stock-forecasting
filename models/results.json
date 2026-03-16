@@ -1,0 +1,7 @@
+{
+  "ARIMA": 1.65,
+  "Linear Regression": 2.35,
+  "PatchTST (price-only)": 3.66,
+  "PatchTST (price+sentiment)": 6.17,
+  "sentiment_gain_pct": -2.51
+}
